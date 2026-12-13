@@ -1,5 +1,13 @@
 node_modules/
 output/
+.agents/
+.claude/
+.github/
+.mcp.json
+INTEGRATIONS.md
+banner-ia-jornalismo.png
+design-ui-ux/
+skills-lock.json
 .env
 .env.*
 !.env.example
