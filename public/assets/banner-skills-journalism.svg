@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1365" height="300" viewBox="0 0 1365 300">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070a09"/>
+      <stop offset=".58" stop-color="#101b29"/>
+      <stop offset="1" stop-color="#06100c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="73%" cy="48%" r="57%">
+      <stop offset="0" stop-color="#c6ff4d" stop-opacity=".2"/>
+      <stop offset=".52" stop-color="#3d753a" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#06100c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#19251e"/>
+      <stop offset="1" stop-color="#0b1110"/>
+    </linearGradient>
+    <linearGradient id="button" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c6ff4d"/>
+      <stop offset="1" stop-color="#d9ff87"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#d7f0c4" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <filter id="soft-glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity=".4"/>
+    </filter>
+    <style>
+      @font-face {
+        font-family: BannerBarlow;
+        src: url("./barlow-condensed-700.woff2") format("woff2");
+        font-weight: 700;
+      }
+      @font-face {
+        font-family: BannerChivo;
+        src: url("./chivo.woff2") format("woff2");
+        font-weight: 400;
+      }
+      .display { font-family: BannerBarlow, "Arial Narrow", Arial, sans-serif; font-weight: 700; }
+      .body { font-family: BannerChivo, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1365" height="300" fill="url(#background)"/>
+  <rect width="1365" height="300" fill="url(#glow)"/>
+  <rect width="1365" height="300" fill="url(#grid)"/>
+  <path d="M0 278H1365" stroke="#c6ff4d" stroke-opacity=".28"/>
+  <path d="M790 0H1365V300H850" fill="none" stroke="#c6ff4d" stroke-opacity=".12" stroke-width="1"/>
+
+  <circle cx="1115" cy="155" r="118" fill="#c6ff4d" opacity=".16" filter="url(#soft-glow)"/>
+  <circle cx="1115" cy="155" r="112" fill="none" stroke="#c6ff4d" stroke-opacity=".3"/>
+  <circle cx="1115" cy="155" r="91" fill="none" stroke="#c6ff4d" stroke-opacity=".12" stroke-dasharray="3 8"/>
+  <path d="M990 206C1040 112 1121 88 1222 111S1320 167 1365 139" fill="none" stroke="#c6ff4d" stroke-opacity=".3" stroke-width="1.5"/>
+  <path d="M1002 225C1056 174 1111 168 1182 184S1306 213 1365 187" fill="none" stroke="#9ecb53" stroke-opacity=".24" stroke-width="1"/>
+  <circle cx="1003" cy="205" r="3" fill="#c6ff4d"/>
+  <circle cx="1220" cy="111" r="3" fill="#c6ff4d"/>
+  <circle cx="1306" cy="213" r="3" fill="#c6ff4d"/>
+
+  <rect x="55" y="40" width="5" height="220" rx="2.5" fill="#c6ff4d"/>
+  <text x="82" y="62" class="body" fill="#c6ff4d" font-size="15" font-weight="700" letter-spacing="3.2">AMAPÁ DIGITAL  /  CATÁLOGO EDITORIAL</text>
+  <text x="80" y="132" class="display" fill="#f3f5ef" font-size="61" letter-spacing=".5">SKILLS PARA</text>
+  <text x="80" y="190" class="display" fill="#c6ff4d" font-size="61" letter-spacing=".5">JORNALISMO</text>
+  <text x="83" y="219" class="body" fill="#d5ddd2" font-size="17">IA, apuração, verificação e dados com responsabilidade humana.</text>
+
+  <rect x="82" y="235" width="252" height="43" rx="4" fill="url(#button)"/>
+  <text x="101" y="263" class="body" fill="#10150c" font-size="15" font-weight="700" letter-spacing="1.15">EXPLORAR O CATÁLOGO</text>
+  <path d="M309 249h12m-5-5 5 5-5 5" fill="none" stroke="#10150c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g filter="url(#shadow)" transform="rotate(-4 1115 154)">
+    <rect x="1008" y="67" width="220" height="169" rx="10" fill="url(#panel)" stroke="#c6ff4d" stroke-opacity=".62"/>
+    <rect x="1008" y="67" width="220" height="26" rx="10" fill="#202c23"/>
+    <circle cx="1025" cy="80" r="3" fill="#f37a6a"/>
+    <circle cx="1037" cy="80" r="3" fill="#f6c75a"/>
+    <circle cx="1049" cy="80" r="3" fill="#c6ff4d"/>
+    <text x="1024" y="116" class="body" fill="#aeb9aa" font-size="10" font-weight="700" letter-spacing="1.6">FLUXO DE APURAÇÃO</text>
+    <rect x="1024" y="128" width="129" height="9" rx="4.5" fill="#eaf0e5" opacity=".85"/>
+    <rect x="1024" y="146" width="174" height="5" rx="2.5" fill="#758274" opacity=".65"/>
+    <rect x="1024" y="157" width="152" height="5" rx="2.5" fill="#758274" opacity=".48"/>
+    <rect x="1024" y="168" width="166" height="5" rx="2.5" fill="#758274" opacity=".34"/>
+    <rect x="1024" y="188" width="54" height="23" rx="11.5" fill="#c6ff4d" opacity=".13" stroke="#c6ff4d" stroke-opacity=".8"/>
+    <text x="1036" y="203" class="body" fill="#d9ff87" font-size="10" font-weight="700">FONTES</text>
+    <rect x="1086" y="188" width="51" height="23" rx="11.5" fill="#c6ff4d" opacity=".13" stroke="#c6ff4d" stroke-opacity=".8"/>
+    <text x="1098" y="203" class="body" fill="#d9ff87" font-size="10" font-weight="700">DADOS</text>
+    <circle cx="1186" cy="193" r="18" fill="#c6ff4d"/>
+    <path d="m1178 193 6 6 11-13" fill="none" stroke="#0a1208" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(1264 45)">
+    <rect width="72" height="30" rx="15" fill="#111a16" stroke="#c6ff4d" stroke-opacity=".56"/>
+    <circle cx="15" cy="15" r="4" fill="#c6ff4d"/>
+    <text x="26" y="19" class="body" fill="#e8eee1" font-size="11" font-weight="700" letter-spacing="1">IA</text>
+  </g>
+  <g transform="translate(1252 232)">
+    <rect width="84" height="30" rx="15" fill="#111a16" stroke="#c6ff4d" stroke-opacity=".56"/>
+    <circle cx="15" cy="15" r="4" fill="#c6ff4d"/>
+    <text x="26" y="19" class="body" fill="#e8eee1" font-size="11" font-weight="700" letter-spacing=".8">CHECAGEM</text>
+  </g>
+</svg>

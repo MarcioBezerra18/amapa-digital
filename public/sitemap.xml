@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+ xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+<url>
+ <loc>http://localhost:3000/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/recursos/tecnologia-redacao/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/recursos/tecnologia-redacao/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/resources/newsroom-technology/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/recursos/tecnologia-redacao/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/resources/newsroom-technology/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/recursos/tecnologia-redacao/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/resources/newsroom-technology/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/recursos/tecnologia-redacao/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/sobre/criterios-editoriais/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/sobre/criterios-editoriais/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/about/editorial-policy/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/sobre/criterios-editoriais/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/about/editorial-policy/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/sobre/criterios-editoriais/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/about/editorial-policy/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/sobre/criterios-editoriais/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/checklist-de-publicacao/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/checklist-de-publicacao/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/publication-checklist/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/checklist-de-publicacao/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/publication-checklist/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/checklist-de-publicacao/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/publication-checklist/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/checklist-de-publicacao/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/traducao-editorial/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/traducao-editorial/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/editorial-translation/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/traducao-editorial/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/editorial-translation/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/traducao-editorial/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/editorial-translation/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/traducao-editorial/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/seo-geo-aeo/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/seo-geo-aeo/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/seo-geo-aeo/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/seo-geo-aeo/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/seo-geo-aeo/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/seo-geo-aeo/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/seo-geo-aeo/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/seo-geo-aeo/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/portais-de-transparencia/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/portais-de-transparencia/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/public-spending-portals/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/portais-de-transparencia/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/public-spending-portals/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/portais-de-transparencia/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/public-spending-portals/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/portais-de-transparencia/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/politica-de-ia-ajor/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/politica-de-ia-ajor/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/newsroom-ai-policy/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/politica-de-ia-ajor/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/newsroom-ai-policy/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/politica-de-ia-ajor/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/newsroom-ai-policy/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/politica-de-ia-ajor/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/pedido-lai/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/pedido-lai/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/freedom-of-information-request/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/pedido-lai/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/freedom-of-information-request/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/pedido-lai/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/freedom-of-information-request/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/pedido-lai/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/jornalismo-legislativo/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/jornalismo-legislativo/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/legislative-journalism/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/jornalismo-legislativo/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/legislative-journalism/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/jornalismo-legislativo/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/legislative-journalism/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/jornalismo-legislativo/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/distribuicao-e-redes/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/distribuicao-e-redes/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/news-distribution-and-social/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/distribuicao-e-redes/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/news-distribution-and-social/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/distribuicao-e-redes/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/news-distribution-and-social/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/distribuicao-e-redes/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/diario-oficial/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/diario-oficial/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/official-gazette-monitor/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/diario-oficial/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/official-gazette-monitor/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/diario-oficial/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/official-gazette-monitor/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/diario-oficial/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/dados-do-ibge/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/dados-do-ibge/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/ibge-statistical-data/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/dados-do-ibge/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/ibge-statistical-data/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/dados-do-ibge/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/ibge-statistical-data/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/dados-do-ibge/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/dados-eleitorais-tse/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/dados-eleitorais-tse/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/electoral-data-tse/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/dados-eleitorais-tse/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/electoral-data-tse/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/dados-eleitorais-tse/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/electoral-data-tse/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/dados-eleitorais-tse/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/verificacao-de-imagem/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/verificacao-de-imagem/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/image-verification/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/verificacao-de-imagem/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/image-verification/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/verificacao-de-imagem/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/image-verification/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/verificacao-de-imagem/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/verificacao-de-claim/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/verificacao-de-claim/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/claim-verification/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/verificacao-de-claim/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/claim-verification/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/verificacao-de-claim/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/claim-verification/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/verificacao-de-claim/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/verificacao-de-fonte/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/verificacao-de-fonte/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/source-verification/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/verificacao-de-fonte/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/source-verification/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/verificacao-de-fonte/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/source-verification/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/verificacao-de-fonte/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/titulo-e-linha-fina/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/titulo-e-linha-fina/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/headlines-and-decks/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/titulo-e-linha-fina/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/headlines-and-decks/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/titulo-e-linha-fina/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/headlines-and-decks/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/titulo-e-linha-fina/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/transcricao-de-entrevista/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/transcricao-de-entrevista/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/interview-transcription/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/transcricao-de-entrevista/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/interview-transcription/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/transcricao-de-entrevista/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/interview-transcription/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/transcricao-de-entrevista/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/arquivo-de-evidencias/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/arquivo-de-evidencias/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/web-evidence-archive/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/arquivo-de-evidencias/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/web-evidence-archive/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/arquivo-de-evidencias/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/web-evidence-archive/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/arquivo-de-evidencias/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/alertas-ambientais-mapbiomas/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/alertas-ambientais-mapbiomas/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/mapbiomas-environmental-alerts/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/alertas-ambientais-mapbiomas/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/mapbiomas-environmental-alerts/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/alertas-ambientais-mapbiomas/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/mapbiomas-environmental-alerts/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/alertas-ambientais-mapbiomas/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/skills/caderno-de-apuracao-documental/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/caderno-de-apuracao-documental/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/documentary-research-notebook/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/caderno-de-apuracao-documental/"/>
+</url>
+<url>
+ <loc>http://localhost:3000/en/skills/documentary-research-notebook/</loc>
+ <xhtml:link rel="alternate" hreflang="pt-BR" href="http://localhost:3000/skills/caderno-de-apuracao-documental/"/>
+ <xhtml:link rel="alternate" hreflang="en" href="http://localhost:3000/en/skills/documentary-research-notebook/"/>
+ <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:3000/skills/caderno-de-apuracao-documental/"/>
+</url>
+</urlset>

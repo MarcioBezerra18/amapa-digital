@@ -1,0 +1,5 @@
+Options -Indexes
+RewriteEngine On
+RewriteBase /
+ErrorDocument 404 /404.html
+RewriteRule ^skills/?$ / [R=301,L]
