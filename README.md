@@ -16,6 +16,8 @@ O build gera os arquivos públicos em `public/`. Para gerar a versão de produç
 npm run build:production
 ```
 
+Além da home principal (`/`), o build gera duas opções visuais para comparação: `/home2/` e `/home3/`.
+
 ## Estrutura
 
 - `build.mjs`: gera as páginas, assets e metadados do site.

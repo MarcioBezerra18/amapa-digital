@@ -677,7 +677,7 @@ ${canonical ? `<meta property="og:url" content="${canonical}">` : ""}
 <meta name="twitter:image" content="${siteUrl("/assets/og-amapa-digital.png")}">`;
 }
 
-function layout({lang, title, description, canonical, alternate, body, schema, detail = false, noindex = false}) {
+function layout({lang, title, description, canonical, alternate, body, schema, detail = false, noindex = false, homeVariant = null}) {
   const isPt = lang === "pt";
   const home = sitePath(isPt ? "/" : "/en/");
   const otherLanguage = isPt ? "en" : "pt";
@@ -701,12 +701,17 @@ ${schema ? `<script type="application/ld+json">${JSON.stringify(schema).replace(
 <a href="${sitePath(isPt ? resourcePages.pt.path : resourcePages.en.path)}">${isPt ? "Recursos" : "Resources"}</a>
 <a href="${sitePath(isPt ? editorialPages.pt.path : editorialPages.en.path)}">${isPt ? "Critérios" : "About"}</a>
 <a href="${AGENSI}" target="_blank" rel="noopener">Agensi</a>
-<a href="${GITHUB}" target="_blank" rel="noopener">GitHub</a>
+<a href="${GITHUB}" target="_blank" rel="noopener">GitHub</a>${homeVariant ? `
+<div class="home-variant-switch" role="group" aria-label="${isPt ? "Versões da página inicial" : "Home page versions"}">
+<a href="${sitePath("/")}"${homeVariant === "current" ? ' aria-current="page"' : ""}>${isPt ? "Home atual" : "Current home"}</a>
+<a href="${sitePath("/home2/")}"${homeVariant === "home2" ? ' aria-current="page"' : ""}>Home 2</a>
+<a href="${sitePath("/home3/")}"${homeVariant === "home3" ? ' aria-current="page"' : ""}>Home 3</a>
+</div>` : ""}
 <a class="language-link" href="${otherPath}" lang="${isPt ? "en" : "pt-BR"}" hreflang="${isPt ? "en" : "pt-BR"}">${isPt ? "English" : "Português"}</a>
 </nav>
 </div>
 </header>
-<main id="main-content" class="shell ${detail ? "detail-page" : "catalog-page"}" tabindex="-1">${body}</main>
+<main id="main-content" class="shell ${detail ? "detail-page" : "catalog-page"}${homeVariant && homeVariant !== "current" ? ` home-variant home-variant--${homeVariant}` : ""}" tabindex="-1">${body}</main>
 <footer class="site-footer">
 <div class="shell footer-inner">
 <div>
@@ -769,13 +774,22 @@ function schemaFor(title, description, url, lang, breadcrumbs = []) {
   };
 }
 
-function catalogPage(lang) {
+function catalogPage(lang, homeVariant = "current") {
   const pt = lang === "pt";
-  const url = pt ? siteUrl("/") : siteUrl("/en/");
-  const title = pt
-    ? "AMAPÁ DIGITAL | IA para jornalismo e redações"
-    : "AMAPÁ DIGITAL | AI tools for journalism";
-  const desc = pt
+  const isAlternateHome = homeVariant !== "current";
+  const url = pt ? siteUrl(homeVariant === "current" ? "/" : `/${homeVariant}/`) : siteUrl("/en/");
+  const title = pt && homeVariant === "home2"
+    ? "AMAPÁ DIGITAL | Home 2 — Jornalismo e inteligência artificial"
+    : pt && homeVariant === "home3"
+      ? "AMAPÁ DIGITAL | Home 3 — Dados para o jornalismo"
+      : pt
+        ? "AMAPÁ DIGITAL | IA para jornalismo e redações"
+        : "AMAPÁ DIGITAL | AI tools for journalism";
+  const desc = pt && homeVariant === "home2"
+    ? "Uma versão visual do AMAPÁ DIGITAL inspirada em redações de inteligência artificial, com ferramentas para apuração, verificação e contexto."
+    : pt && homeVariant === "home3"
+      ? "Uma versão visual do AMAPÁ DIGITAL inspirada em painéis de dados, com ferramentas para apuração, verificação e contexto editorial."
+      : pt
     ? "Ferramentas e guias de IA para jornalistas no Amapá: apuração, verificação de fontes, dados públicos e publicação responsável."
     : "AI tools and guides for journalism in Amapá: reporting, source verification, public data and responsible publishing.";
   const cards = tools.map(t => {
@@ -795,8 +809,58 @@ ${agensiLink(t, lang)}
   const filters = [{id: "all", pt: "Todas", en: "All"}, ...groups].map(group =>
     `<button type="button" data-filter="${group.id}" aria-pressed="${group.id === "all"}">${group[lang]}</button>`
   ).join("\n");
-  const body = `
-<div class="reading-progress" aria-hidden="true"></div>
+  const alternateHero = homeVariant === "home2" ? `
+<section class="hero hero--neural" aria-labelledby="hero-title">
+<div class="hero-atmosphere" aria-hidden="true">
+<div class="hero-grid"><span></span><span></span><span></span></div>
+<span class="hero-particles"></span>
+</div>
+<div class="hero-stage">
+<div class="hero-copy">
+<p class="hero-kicker">${pt ? "Jornalismo, tecnologia e informação" : "Journalism, technology and information"}</p>
+<h1 id="hero-title"><span>${pt ? "Tecnologia que apoia." : "Technology that supports."}</span> <em>${pt ? "Jornalismo que responde." : "Journalism that answers."}</em></h1>
+<p class="lead">${pt
+  ? "Um espaço de ferramentas para investigar com mais contexto, verificar evidências e manter a responsabilidade editorial nas mãos de pessoas."
+  : "A space for tools to investigate with context, verify evidence and keep editorial responsibility in human hands."}</p>
+<a class="button" href="#tools">${pt ? "Explorar ferramentas" : "Explore the tools"}${arrow("down")}</a>
+<div class="hero-steps" aria-label="${pt ? "Etapas editoriais" : "Editorial stages"}">
+<span><b>01</b>${pt ? "Apurar" : "Report"}</span><span><b>02</b>${pt ? "Verificar" : "Verify"}</span><span><b>03</b>${pt ? "Contextualizar" : "Contextualize"}</span>
+</div>
+</div>
+<div class="hero-media" aria-hidden="true">
+<img src="${sitePath("/assets/home2-neural-room.webp")}" width="1600" height="800" alt="" fetchpriority="high">
+<span class="hero-media-shade"></span>
+<div class="hero-media-note"><span class="hero-media-note__signal"></span>${pt ? "IA como apoio. Jornalismo como compromisso." : "AI as support. Journalism as a commitment."}</div>
+</div>
+<button class="hero-motion-toggle" type="button" data-resume-label="${pt ? "Retomar animações" : "Resume animations"}" hidden>${pt ? "Pausar animações" : "Pause animations"}</button>
+</div>
+</section>` : `
+<section class="hero hero--dashboard" aria-labelledby="hero-title">
+<div class="hero-atmosphere" aria-hidden="true">
+<div class="hero-grid"><span></span><span></span><span></span></div>
+<span class="hero-particles"></span>
+</div>
+<div class="hero-stage">
+<div class="hero-copy">
+<p class="hero-kicker">${pt ? "Ferramentas para uma apuração mais clara" : "Tools for clearer reporting"}</p>
+<h1 id="hero-title"><span>${pt ? "Menos ruído." : "Less noise."}</span> <em>${pt ? "Mais contexto." : "More context."}</em></h1>
+<p class="lead">${pt
+  ? "Dados, fontes e evidências em perspectiva. Explore recursos de IA para apoiar o trabalho jornalístico — sem automatizar o julgamento editorial."
+  : "Data, sources and evidence in perspective. Explore AI tools that support journalism—without automating editorial judgment."}</p>
+<a class="button" href="#tools">${pt ? "Encontrar uma ferramenta" : "Find a tool"}${arrow("down")}</a>
+<div class="hero-steps" aria-label="${pt ? "Princípios da apuração" : "Reporting principles"}">
+<span><b>01</b>${pt ? "Fontes" : "Sources"}</span><span><b>02</b>${pt ? "Evidências" : "Evidence"}</span><span><b>03</b>${pt ? "Contexto" : "Context"}</span>
+</div>
+</div>
+<div class="hero-media" aria-hidden="true">
+<img src="${sitePath("/assets/home3-data-dashboard.webp")}" width="1024" height="768" alt="" fetchpriority="high">
+<span class="hero-media-shade"></span>
+<div class="hero-media-note"><span class="hero-media-note__signal"></span>${pt ? "Dado sem contexto não é conclusão." : "Data without context is not a conclusion."}</div>
+</div>
+<button class="hero-motion-toggle" type="button" data-resume-label="${pt ? "Retomar animações" : "Resume animations"}" hidden>${pt ? "Pausar animações" : "Pause animations"}</button>
+</div>
+</section>`;
+  const hero = homeVariant === "current" ? `
 <section class="hero" aria-labelledby="hero-title">
 <div class="hero-atmosphere" aria-hidden="true">
 <div class="hero-grid"><span></span><span></span><span></span></div>
@@ -821,7 +885,9 @@ ${scanOverlay(pt)}
 </div>
 <button class="hero-motion-toggle" type="button" data-resume-label="${pt ? "Retomar animações" : "Resume animations"}" hidden>${pt ? "Pausar animações" : "Pause animations"}</button>
 </div>
-</section>
+</section>` : alternateHero;
+  const body = `
+<div class="reading-progress" aria-hidden="true"></div>${hero}
 <section class="training-feature" aria-labelledby="training-feature-title">
 <div class="training-feature__copy">
 <p class="tag">${pt ? "Formação recomendada" : "Recommended training"}</p>
@@ -877,8 +943,10 @@ ${cards}
 </section>`;
   return layout({
     lang,title,description:desc,canonical:url,
-    alternate:{pt:siteUrl("/"),en:siteUrl("/en/")},
-    body,schema:schemaFor(title,desc,url,lang)
+    alternate:isAlternateHome ? null : {pt:siteUrl("/"),en:siteUrl("/en/")},
+    body,schema:schemaFor(title,desc,url,lang),noindex:isAlternateHome,
+    homeVariant:pt ? homeVariant : null,
+    detail:false
   });
 }
 
@@ -1118,6 +1186,8 @@ const assetNames = [
   "editorial-desk.webp",
   "newsroom-scan.webp",
   "newsroom-scan-640.webp",
+  "home2-neural-room.webp",
+  "home3-data-dashboard.webp",
   "barlow-condensed-700.woff2",
   "chivo.woff2",
   "barlow-condensed-OFL.txt",
@@ -1140,6 +1210,8 @@ await sharp(Buffer.from(await fs.readFile(new URL("./site-assets/banner-skills-j
   .toFile(`${OUT}/assets/banner-skills-journalism.png`);
 
 await write(`${OUT}/index.html`, catalogPage("pt"));
+await write(`${OUT}/home2/index.html`, catalogPage("pt", "home2"));
+await write(`${OUT}/home3/index.html`, catalogPage("pt", "home3"));
 await write(`${OUT}/en/index.html`, catalogPage("en"));
 await write(`${OUT}${resourcePages.pt.path}index.html`, newsroomTechnologyPage("pt"));
 await write(`${OUT}${resourcePages.en.path}index.html`, newsroomTechnologyPage("en"));
@@ -1212,6 +1284,6 @@ ErrorDocument 404 ${sitePath("/404.html")}
 RewriteRule ^skills/?$ ${sitePath("/")} [R=301,L]
 `);
 
-console.log(`Build concluído: ${8 + tools.length * 2} páginas HTML.`);
+console.log(`Build concluído: ${10 + tools.length * 2} páginas HTML.`);
 console.log(`Sitemap: ${OUT}/sitemap.xml`);
 console.log(`Imagem OG: ${OUT}/assets/og-amapa-digital.png`);

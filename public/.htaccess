@@ -1,5 +1,5 @@
 Options -Indexes
 RewriteEngine On
-RewriteBase /
-ErrorDocument 404 /404.html
-RewriteRule ^skills/?$ / [R=301,L]
+RewriteBase /skills-journalism/
+ErrorDocument 404 /skills-journalism/404.html
+RewriteRule ^skills/?$ /skills-journalism/ [R=301,L]
